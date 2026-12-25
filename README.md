@@ -49,6 +49,9 @@ user_agent.device.family  # returns 'iPhone'
 user_agent.device.brand # returns 'Apple'
 user_agent.device.model # returns 'iPhone'
 
+# Accessing the full result from ua-parser
+user_agent.ua_dict  # returns {'user_agent': {...}, 'os': {...}, 'device': {...}, 'string': '...'}
+
 # Viewing a pretty string version
 str(user_agent) # returns "iPhone / iOS 5.1 / Mobile Safari 5.1"
 ```

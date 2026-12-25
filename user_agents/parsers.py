@@ -1,4 +1,5 @@
 from collections import namedtuple
+from copy import deepcopy
 
 from ua_parser import user_agent_parser
 from .compat import string_types
@@ -141,6 +142,7 @@ class UserAgent(object):
 
     def __init__(self, user_agent_string):
         ua_dict = user_agent_parser.Parse(user_agent_string)
+        self._ua_dict = ua_dict
         self.ua_string = user_agent_string
         self.os = parse_operating_system(**ua_dict['os'])
         self.browser = parse_browser(**ua_dict['user_agent'])
@@ -155,6 +157,11 @@ class UserAgent(object):
 
     def __unicode__(self):
         return unicode(str(self))
+
+    @property
+    def ua_dict(self):
+        # ua-parser caches this dict, return a copy so it can be safely changed
+        return deepcopy(self._ua_dict)
 
     def _is_android_tablet(self):
         # Newer Android tablets don't have "Mobile" in their user agent string,

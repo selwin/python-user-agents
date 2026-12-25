@@ -1,3 +1,4 @@
+import re
 from collections import namedtuple
 
 from ua_parser import user_agent_parser
@@ -91,6 +92,18 @@ EMAIL_PROGRAM_FAMILIES = set((
     'kmail2',
     'YahooMobileMail'
 ))
+
+# Detects bots that ua-parser doesn't report as "Spider"
+BOT_UA_PATTERN = re.compile(
+    r'\+ ?https?://'  # Contact URL, e.g. (+http://example.com/bot.html)
+    # Bots join the word to their name, e.g. Bytespider. Phones usually don't,
+    # e.g. "M bot 54", except for Cubot and "XBot Junior"
+    r'|(?<=[\w-])(?<!cu)(?:bot|crawler|spider)\b(?! \w)'
+    r'|(?<!cu)(?:bot|crawler|spider)/\d'  # e.g. Bot/1.0
+    r'|Google Favicon'
+    r'|check_http',  # Nagios
+    re.IGNORECASE
+)
 
 def verify_attribute(attribute):
     if isinstance(attribute, string_types) and attribute.isdigit():
@@ -269,7 +282,9 @@ class UserAgent(object):
 
     @property
     def is_bot(self):
-        return self.device.family == 'Spider'
+        if self.device.family == 'Spider':
+            return True
+        return BOT_UA_PATTERN.search(self.ua_string) is not None
 
     @property
     def is_email_client(self):

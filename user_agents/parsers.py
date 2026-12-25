@@ -48,6 +48,7 @@ TABLET_DEVICE_FAMILIES = (
     'Galaxy Tab',
     'Xoom',
     'Dell Streak',
+    'Generic Tablet',
 )
 
 TABLET_DEVICE_BRANDS = (
@@ -159,7 +160,9 @@ class UserAgent(object):
     def _is_android_tablet(self):
         # Newer Android tablets don't have "Mobile" in their user agent string,
         # older ones like Galaxy Tab still have "Mobile" though they're not
+        # QQ Browser puts its own name between "Mobile" and "Safari"
         return ('Mobile Safari' not in self.ua_string and
+                'Mobile MQQBrowser' not in self.ua_string and
                 self.browser.family != "Firefox Mobile")
 
     def _is_blackberry_touch_capable_device(self):
@@ -237,7 +240,7 @@ class UserAgent(object):
         if self.os.family == 'Windows':
             if self.os.version_string.startswith(('RT', 'CE')):
                 return True
-            if self.os.version_string.startswith('8') and 'Touch' in self.ua_string:
+            if self.os.version_string.startswith(('8', '10')) and 'Touch' in self.ua_string:
                 return True
         if 'BlackBerry' in self.os.family and self._is_blackberry_touch_capable_device():
             return True

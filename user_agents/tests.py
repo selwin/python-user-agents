@@ -86,6 +86,16 @@ class UserAgentsTest(unittest.TestCase):
         self.assertEqual(iphone_ua.device.family,
                          ua_dict['device']['family'])
 
+    def test_ua_dict(self):
+        self.assertEqual(iphone_ua.ua_dict,
+                         user_agent_parser.Parse(iphone_ua_string))
+
+    def test_ua_dict_is_a_copy(self):
+        # ua-parser caches its results, so changes must not reach other callers
+        iphone_ua.ua_dict['os']['family'] = 'changed'
+        self.assertEqual(iphone_ua.ua_dict['os']['family'], 'iOS')
+        self.assertEqual(parse(iphone_ua_string).os.family, 'iOS')
+
     def test_is_tablet_property(self):
         self.assertFalse(iphone_ua.is_tablet)
         self.assertFalse(galaxy_s3_ua.is_tablet)

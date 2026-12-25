@@ -322,6 +322,105 @@
         "ua_string": "Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.2; ARM; Trident/6.0)",
         "str": "PC / Windows RT / IE 10"
     },
+    "applebot": {
+        "is_bot": true,
+        "is_mobile": false,
+        "is_pc": true,
+        "is_tablet": false,
+        "is_touch_capable": false,
+        "ua_string": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15 (Applebot/0.1; +http://www.apple.com/go/applebot)",
+        "str": "PC / Mac OS X 10.15.7 / Applebot 0.1"
+    },
+    "google_plus_bot": {
+        "is_bot": true,
+        "is_mobile": false,
+        "is_pc": true,
+        "is_tablet": false,
+        "is_touch_capable": false,
+        "ua_string": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36 Google-PageRenderer Google (+https://developers.google.com/+/web/snippet/)",
+        "str": "PC / Linux / GooglePlusBot"
+    },
+    "google_favicon": {
+        "is_bot": true,
+        "is_mobile": false,
+        "is_pc": true,
+        "is_tablet": false,
+        "is_touch_capable": false,
+        "ua_string": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)  Chrome/49.0.2623.75 Safari/537.36 Google Favicon",
+        "str": "PC / Linux / Chrome 49.0.2623"
+    },
+    "bytespider": {
+        "is_bot": true,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Mozilla/5.0 (Linux; Android 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; Bytespider; https://zhanzhang.toutiao.com/)",
+        "str": "Generic Smartphone / Android 5.0 / Bytespider"
+    },
+    "haosou_spider": {
+        "is_bot": true,
+        "is_mobile": false,
+        "is_pc": true,
+        "is_tablet": false,
+        "is_touch_capable": false,
+        "ua_string": "Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.1 (KHTML, like Gecko) Chrome/21.0.1180.89 Safari/537.1; 360Spider(compatible; HaosouSpider; http://www.haosou.com/help/help_3_2.html)",
+        "str": "PC / Windows 7 / 360Spider"
+    },
+    "nagios_check_http": {
+        "is_bot": true,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": false,
+        "ua_string": "check_http/v2.0.3 (nagios-plugins 2.0.3)",
+        "str": "Other / Other / Other"
+    },
+    "cubot_phone": {
+        "is_bot": false,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Mozilla/5.0 (Linux; Android 9; CUBOT_X19) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Mobile Safari/537.36",
+        "str": "CUBOT_X19 / Android 9 / Chrome Mobile 70.0.3538"
+    },
+    "m_bot_phone": {
+        "is_bot": false,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Mozilla/5.0 (Linux; Android 7.0; M bot 54) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Mobile Safari/537.36",
+        "str": "M bot 54 / Android 7.0 / Chrome Mobile 70.0.3538"
+    },
+    "xbot_phone": {
+        "is_bot": false,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Mozilla/5.0 (Linux; Android 8.1.0; XBot Junior) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Mobile Safari/537.36",
+        "str": "XBot Junior / Android 8.1.0 / Chrome Mobile 70.0.3538"
+    },
+    "spider_tablet": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Mozilla/5.0 (Linux; Android 13; Spider 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36",
+        "str": "Spider 8 / Android 13 / Chrome 70.0.3538"
+    },
+    "email_in_user_agent": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": true,
+        "is_tablet": false,
+        "is_touch_capable": false,
+        "ua_string": "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1; user@example.com; .NET CLR 1.1.4322)",
+        "str": "PC / Windows XP / IE 6.0"
+    },
     "googlebot_mobile": {
         "is_bot": true,
         "is_mobile": true,

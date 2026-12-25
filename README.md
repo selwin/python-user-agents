@@ -15,7 +15,7 @@ Installation
 
 `user-agents` is hosted on [PyPI](http://pypi.python.org/pypi/user-agents/) and can be installed as such:
 
-    pip install pyyaml ua-parser user-agents
+    pip install user-agents
 
 Alternatively, you can also get the latest source code from [Github](https://github.com/selwin/python-user-agents) and install it manually.
 

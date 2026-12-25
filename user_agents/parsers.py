@@ -240,7 +240,7 @@ class UserAgent(object):
         if self.os.family == 'Windows':
             if self.os.version_string.startswith(('RT', 'CE')):
                 return True
-            if self.os.version_string.startswith('8') and 'Touch' in self.ua_string:
+            if self.os.version_string.startswith(('8', '10')) and 'Touch' in self.ua_string:
                 return True
         if 'BlackBerry' in self.os.family and self._is_blackberry_touch_capable_device():
             return True

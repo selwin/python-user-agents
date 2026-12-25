@@ -130,6 +130,7 @@ Changelog
 
 * Properly detect Firefox tablets as tablets
 * Properly detect phones using QQ Browser as mobile
+* Properly detect touch capable Windows 10 devices
 
 ### Version 2.2.0 (2020-08-23)
 * `ua-parser` >= 0.10.0 is required. Thanks @jnozsc!

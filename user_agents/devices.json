@@ -429,5 +429,32 @@
         "is_touch_capable": true,
         "ua_string": "Mozilla/5.0 (Tablet; rv:29.0) Gecko/29.0 Firefox/29.0",
         "str": "Generic Tablet / Firefox OS / Firefox Mobile 29.0"
+    },
+    "qq_browser_phone": {
+        "is_bot": false,
+        "is_mobile": true,
+        "is_pc": false,
+        "is_tablet": false,
+        "is_touch_capable": true,
+        "ua_string": "Mozilla/5.0 (Linux; Android 4.4.2; SM-N9005 Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/37.0.0.0 Mobile MQQBrowser/6.2 TBS/036215 Safari/537.36 MicroMessenger/6.3.16.49_r03ae324.780 NetType/WIFI Language/zh_CN",
+        "str": "Samsung SM-N9005 / Android 4.4.2 / QQ Browser Mobile 6.2"
+    },
+    "qq_browser_tablet": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Mozilla/5.0 (Linux; Android 11; SM-T507 Build/RP1A.200720.012) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/66.0.3359.126 MQQBrowser/6.2 TBS/045713 Safari/537.36",
+        "str": "Samsung SM-T507 / Android 11 / QQ Browser Mobile 6.2"
+    },
+    "facebook_tablet_t_mobile": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Mozilla/5.0 (Linux; Android 11; SM-T507 Build/RP1A.200720.012; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/96.0.4664.45 Safari/537.36 [FB_IAB/FB4A;FBAV/345.0.0.34.118;FBCR/T-Mobile;]",
+        "str": "Samsung SM-T507 / Android 11 / Facebook 345.0.0"
     }
 }

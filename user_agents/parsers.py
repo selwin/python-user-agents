@@ -48,6 +48,7 @@ TABLET_DEVICE_FAMILIES = (
     'Galaxy Tab',
     'Xoom',
     'Dell Streak',
+    'Generic Tablet',
 )
 
 TABLET_DEVICE_BRANDS = (

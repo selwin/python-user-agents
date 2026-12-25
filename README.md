@@ -126,6 +126,10 @@ Running Tests
 
 Changelog
 ---------
+### Unreleased
+
+* Properly detect Firefox tablets as tablets
+
 ### Version 2.2.0 (2020-08-23)
 * `ua-parser` >= 0.10.0 is required. Thanks @jnozsc!
 * Added `get_device()`, `get_os()` and `get_browser()` instance methods

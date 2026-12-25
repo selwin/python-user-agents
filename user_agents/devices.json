@@ -411,5 +411,23 @@
         "is_touch_capable": false,
         "ua_string": "Mozilla/5.0 (X11; CrOS i686 0.12.433) AppleWebKit/534.30 (KHTML, like Gecko) Chrome/12.0.742.77 Safari/534.30",
         "str": "CrOS"
+    },
+    "firefox_android_tablet": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Mozilla/5.0 (Android; Tablet; rv:20.0) Gecko/20.0 Firefox/20.0",
+        "str": "Generic Tablet / Android / Firefox Mobile 20.0"
+    },
+    "firefox_os_tablet": {
+        "is_bot": false,
+        "is_mobile": false,
+        "is_pc": false,
+        "is_tablet": true,
+        "is_touch_capable": true,
+        "ua_string": "Mozilla/5.0 (Tablet; rv:29.0) Gecko/29.0 Firefox/29.0",
+        "str": "Generic Tablet / Firefox OS / Firefox Mobile 29.0"
     }
 }
